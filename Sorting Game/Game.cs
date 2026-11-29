@@ -48,11 +48,26 @@ namespace MohawkGame2D
             Draw.Rectangle(480, Window.Height / 3 * 2, Window.Width / 5, Window.Height / 3);
 
             Draw.SetLineSize(0);
-            Draw.Circle(280, 105, 24);
-            Draw.Circle(320, 105, 24);
-            Draw.Triangle(260, 115, 340, 115, 300, 159);
+            Draw.SetFillColor(0, 0, 0);
+            Draw.Rectangle(0, 0, 600, 100);
+            Draw.SetFillColor(142, 142, 142);
+            Draw.SetLineSize(0);
 
 
+
+            // Heart Boxes
+            //Draw.SetFillColor(200, 200, 200);
+            Draw.Triangle(267, 40, 334, 40, 300, 80);
+            Draw.Arc(284, 40, 36, 36, 180, 360);
+            Draw.Arc(316, 40, 36, 36, 180, 360);
+
+            Draw.Triangle(167, 40, 234, 40, 200, 80);
+            Draw.Arc(184, 40, 36, 36, 180, 360);
+            Draw.Arc(216, 40, 36, 36, 180, 360);
+
+            Draw.Triangle(367, 40, 434, 40, 400, 80);
+            Draw.Arc(384, 40, 36, 36, 180, 360);
+            Draw.Arc(416, 40, 36, 36, 180, 360);
 
 
 
