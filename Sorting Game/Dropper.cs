@@ -20,7 +20,7 @@ namespace MohawkGame2D
 
         private static void DrawDropper()
         {
-            Draw.SetFillColor(169, 169, 169);
+            Draw.SetFillColor(94, 85, 108);
             Draw.SetLineSize(0);
             Draw.Rectangle(position.X - 20, position.Y, 40, 85); // body
             Draw.Rectangle(position.X - 40, position.Y + 85, 80, 30); // lower bar
@@ -36,7 +36,7 @@ namespace MohawkGame2D
         public static void DrawBall()
         {
             Draw.SetLineColor(169, 169, 169);
-            Draw.SetLineSize(5);
+            Draw.SetLineSize(3);
             Draw.SetFillColor(currentColor);
             Draw.Circle(ballPosition, radius);
         }

@@ -19,7 +19,7 @@ namespace MohawkGame2D
         public static int score = 0;
         // colors
         Color heartRed = new Color(255, 125, 146);
-        Color heartGray = new Color(167, 167, 167);
+        Color heartGray = new Color(94, 85, 108);
 
         public void Setup()
         {
@@ -50,6 +50,7 @@ namespace MohawkGame2D
             // Hearts/Lives
             Draw.SetFillColor(200, 200, 200);
 
+            // Middle Heart
             if (health >= 1)
             {
                 Draw.SetFillColor(heartRed);
@@ -62,6 +63,7 @@ namespace MohawkGame2D
             Draw.Arc(284, 40, 36, 36, 180, 360);
             Draw.Arc(316, 40, 36, 36, 180, 360);
 
+            // Left Heart
             if (health >= 2)
             {
                 Draw.SetFillColor(heartRed);
@@ -74,6 +76,7 @@ namespace MohawkGame2D
             Draw.Arc(184, 40, 36, 36, 180, 360);
             Draw.Arc(216, 40, 36, 36, 180, 360);
 
+            // Right Heart
             if (health >= 3)
             {
                 Draw.SetFillColor(heartRed);
@@ -104,12 +107,9 @@ namespace MohawkGame2D
             {
                 health = defaultHealth;
             }
+
         }
-        //public void SortingBoxes()
-        //{
-        // Red Sorting Box
-        //Draw.Rectangle(0, Window.Height / 3 * 2, Window.Width / 5, Window.Height / 3);
-        //}
+
     }
 
 }

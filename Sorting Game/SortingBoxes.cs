@@ -45,8 +45,8 @@ namespace MohawkGame2D
 
             for (int i = 0; i < arrayLength; i++)
             {
-                Draw.LineSize = 5;
-                Draw.LineColor = new Color(169, 169, 169);
+                Draw.LineSize = 4;
+                Draw.LineColor = new Color(94, 85, 108);
 
                 Draw.FillColor = boxColors[i];
                 Vector2 boxPosition = new Vector2(i * boxWidth, Window.Height - boxHeight);
